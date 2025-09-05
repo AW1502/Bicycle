@@ -1,0 +1,115 @@
+@charset "utf-8";
+@import url("common.css");
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#bicycle {
+    text-align: center;
+}
+
+
+header ul {
+    list-style-type: none;
+    display: flex;
+}
+header img {
+    width: 100px;
+}
+.head {
+    margin-top: 10px;
+}
+.head2 {
+    margin-top: 17px;
+}
+.head3 {
+    margin-top: 17px;
+    margin-left: 50px;
+}
+header img{
+    margin-right: 300px;
+}
+.bicycle {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+#about ul {
+    list-style-type: none;
+    display: flex;
+}
+#about img {
+    width: 100px;
+    border-radius: 50px;
+}
+h2 {
+    margin-bottom: 50px;
+}
+#center h2{
+    border-bottom: dashed 3px #3a3a3f;
+    display: inline-block;
+}
+#bicycle ul {
+    list-style-type: none;
+    display: flex;
+}
+#bicycle img {
+    width: 250px;
+}
+.space{
+    margin-right: 10px;
+}
+#about{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+#bicycle{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+@media screen and (max-width: 600px) {
+    #about ul{
+        display: block;
+    }
+    #bicycle ul{
+        display: block;
+    }
+    .head{
+        margin-left: 200px;
+    }
+    header img{
+        margin-left: -200px;
+    }
+    .head2{
+        margin-left: -150px;
+    }
+    h2{
+        margin-left: 10px;
+    }
+    .img img{
+        margin-left: 60px;
+    }
+    .img2{
+        margin-left: 25px;
+    }
+    .text{
+        margin-left: -100px;
+        margin-top: 20px;
+    }
+}
